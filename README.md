@@ -1,5 +1,5 @@
 # Amazon India Sales Dashboard
-**Student: Raniya Kamaru | Excel
+Student: Raniya Kamaru | Tool used: Microsoft Excel
 
 ## 1. Project Overview
 This project is an interactive Sales Dashboard created using Microsoft Excel to analyze sales performance and identify business trends.The dashboard will provide a comprehensive, at-a-glance view of Sales, Profit, Products, Orders, Customer Order Status, Payments, Fulfilment, and Geographic Performance, all consolidated in one place.
@@ -44,12 +44,12 @@ extending the analysis:
 
 ## 4. KPI Definitions
 these are found using a pivot table: 
-- Total Sales           Sum of Total_Sales_INR          ₹155,789,893.89
-- Total Profit          Sum of Profit_INR               ₹33,167,008.49
-- Total Orders          Sum of ORDER COUNT              10,000
-- Total Units Sold      Sum of Quantity                 24,926
-- Average Order Value   Total Sales ÷ Total Orders      ₹15,578.99
-- Total profit          total profit/total sales *100   21%
+- Total Sales :          Sum of Total_Sales_INR   :       ₹155,789,893.89
+- Total Profit   :       Sum of Profit_INR         :      ₹33,167,008.49
+- Total Orders    :      Sum of ORDER COUNT         :     10,000
+- Total Units Sold  :    Sum of Quantity             :    24,926
+- Average Order Value  : Total Sales ÷ Total Orders   :   ₹15,578.99
+- Total profit  :        total profit/total sales *100 :  21%
                  
 ## 5. Dashboard Preview
 <img width="811" height="632" alt="AMAZON SALES DASHBOARD" src="https://github.com/user-attachments/assets/4aa9b995-60ee-47d3-bfcc-9201f688bb9f" />
